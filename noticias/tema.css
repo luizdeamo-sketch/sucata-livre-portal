@@ -568,3 +568,75 @@ h1, h2, h3, .g-titulo { font-family: var(--fonte-titulos), "Arial Narrow", sans-
 
 /* o texto escondido para leitor de tela fica preso dentro da faixa rolável (sem isso a página alargava no celular) */
 .sa-faixa li { position: relative; }
+
+/* ===== Conselho de 02/12: letra para ler no pátio, quadro de preços claro e menu inteiro no celular ===== */
+.topo-frase { padding-block: 0 10px; font-size: .9375rem; font-weight: 700; color: #3D434B; }
+.sa-faixa header p { font-size: .875rem; }
+.sa-faixa .sa-nao { font-weight: 800; text-decoration: underline; text-underline-offset: 3px; }
+.sa-nome, .sa-nome small { font-size: .875rem; color: #C3C8CF; }
+.sa-alta, .sa-baixa { font-size: .95rem; }
+#sa-todos, .sa-ver { display: none; }
+.sa-nota { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 18px; padding-block: 4px; font-size: .875rem; color: #3D434B; }
+.sa-nota summary { min-height: 32px; display: flex; align-items: center; gap: 6px; font-weight: 700; cursor: pointer; }
+.sa-nota summary::after { content: "+"; font-weight: 800; }
+.sa-nota details[open] summary::after { content: "\2212"; }
+.sa-nota details[open] { flex-basis: 100%; padding-bottom: 6px; }
+.menu a { font-size: 1rem; }
+.sa-tarja, .sa-cartao-txt p, .sa-caixa .sa-linha p, .sa-selo, .sa-creditos { font-size: .875rem; }
+.sa-escura { --suave: #C3C8CF; }
+.sa-clara { --suave: #3D434B; }
+.sa-manchete h2 a { color: #14171C; }
+.sa-manchete > p, .sa-abre p, .linha-resumo { color: #3D434B; }
+.sa-abre p, .linha-resumo, .linha .linha-resumo, .cartao p { font-size: 1.0625rem; line-height: 1.45; }
+.cartao .assinatura, .linha .assinatura, .assinatura, .materia-texto figcaption, .legenda, .an-parceiro, .an-selos strong,
+.titulos time, .etiqueta, .g-chapeu, .g-apoio, .g-ler, .g-quadro span, .aviso-conteudo, .l-meses a span, .trilha { font-size: .875rem; }
+.assinatura, .materia-texto figcaption, .titulos time, .aviso-conteudo { color: #3D434B; }
+.rodape-dentro, .rodape-dentro li, .rodape .credito { font-size: 1rem; }
+.rodape-atalhos { display: flex; flex-wrap: wrap; gap: 0 20px; }
+.rodape-atalhos a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: #FFC629; }
+.sa-manchete ul { padding-top: 0; }
+.sa-manchete li + li { border-top: 1px solid #E1E3DD; }
+.sa-manchete li a { min-height: 48px; padding-block: 12px; font-size: 1.0625rem; line-height: 1.3; }
+
+@media (min-width: 1100px) and (max-width: 1700px) {
+  .menu li, .menu a { font-size: .9375rem; }
+  .sa-faixa header { max-width: 14rem; }
+  .sa-faixa header p { font-size: .875rem; line-height: 1.2; }
+  .sa-faixa li { padding-inline: 8px; column-gap: 5px; }
+  .sa-faixa strong { font-size: 1.4rem; }
+  .sa-alta, .sa-baixa { font-size: .875rem; }
+}
+
+@media (max-width: 759px) {
+  .topo-frase { padding-block: 6px 0; font-size: .875rem; line-height: 1.35; }
+  .topo-dentro .topo-botoes .botao { font-size: .875rem; padding-inline: 10px; }
+  /* menu inteiro, sem arrastar */
+  .menu ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; overflow: visible; -webkit-mask-image: none; mask-image: none; padding-block: 8px; padding-right: 16px; }
+  .menu li, .menu li:nth-child(n) { order: 0; display: flex; margin: 0; }
+  .menu li:first-child, .menu li:has(a[href$="ultimas.html"]), .menu li:has(a[href$="sobre.html"]), .menu li:has(a[href$="contato.html"]) { display: none; }
+  .menu li a, .menu li:nth-child(2) a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 3px 4px; border: 1px solid #D4D7D0; border-radius: 10px; font-size: .875rem; line-height: 1.15; text-align: center; white-space: normal; }
+  .menu li a[aria-current] { background: #FFF3CC; border-color: #FFC629; }
+  /* quadro: título em cima e quatro números em grade */
+  .sa-faixa { flex-direction: column; }
+  .sa-faixa header { display: flex; flex-direction: row; flex-wrap: wrap; justify-content: flex-start; align-items: baseline; gap: 0 8px; padding: 6px 16px; }
+  .sa-faixa h2 { font-size: 1.25rem; }
+  .sa-faixa header p { line-height: 1.3; }
+  .sa-faixa ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: visible; }
+  .sa-faixa li { display: none; padding: 4px 12px 4px 16px; column-gap: 6px; border-bottom: 1px solid #2A2E35; white-space: nowrap; }
+  .sa-faixa li.sa-chave, .sa-faixa li.sa-dolar { display: grid; }
+  .sa-faixa li.sa-dolar { order: -1; }
+  .sa-nome { line-height: 1.3; }
+  .sa-faixa strong { font-size: 1.5rem; }
+  .sa-alta, .sa-baixa { font-size: .875rem; }
+  #sa-todos { display: block; }
+  #sa-todos:checked ~ .sa-faixa li { display: grid; }
+  .sa-nota { gap: 0 20px; padding-block: 0 4px; }
+  .sa-nota .sa-ver, .sa-nota summary { display: flex; align-items: center; min-height: 44px; font-weight: 800; cursor: pointer; }
+  .sa-nota .sa-ver { text-decoration: underline; }
+  .sa-nota > p { order: 3; flex-basis: 100%; line-height: 1.35; }
+  .sa-ver-menos, #sa-todos:checked ~ .sa-nota .sa-ver-mais { display: none; }
+  #sa-todos:checked ~ .sa-nota .sa-ver-menos { display: inline; }
+  #sa-todos:focus-visible ~ .sa-nota .sa-ver { outline: 3px solid #1F5C99; }
+  .sa-topo { padding-top: 12px; }
+  .sa-foto-grande { height: 150px; }
+}
