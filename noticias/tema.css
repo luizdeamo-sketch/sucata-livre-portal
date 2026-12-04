@@ -640,3 +640,59 @@ h1, h2, h3, .g-titulo { font-family: var(--fonte-titulos), "Arial Narrow", sans-
   .sa-topo { padding-top: 12px; }
   .sa-foto-grande { height: 150px; }
 }
+
+/* ===== Paleta clara (04/12, pedido do Luiz: "ficou muito pesado"). O amarelo forte fica só no logo. ===== */
+:root {
+  --s-tinta: #2B323C; --s-apoio: #4A525C; --s-linha: #E6E4DC;
+  --s-marca: #FFF0BF; --s-marca-forte: #FFE59A; --s-marca-texto: #6E4B00;
+  --s-quadro: #F8F7F3; --s-bloco: #F3F4F5; --s-pratica: #FFF9E8;
+  --s-acao: #3D4652; --s-acao-texto: #FFFFFF;
+}
+body { color: var(--s-tinta); }
+.topo, .menu, .menu a { color: var(--s-tinta); }
+.topo .botao { background: var(--s-marca-forte); color: var(--s-tinta); }
+.botao, .busca button, .proposito .botao { background: var(--s-acao); color: var(--s-acao-texto); }
+.menu a[href="contato.html"], .menu a[href="noticias/contato.html"] { border: 1px solid #9AA1AA; }
+.menu a:hover, .menu a[aria-current] { border-bottom-color: var(--s-marca-forte); }
+.sa-faixa { background: var(--s-quadro); color: var(--s-tinta); }
+.sa-faixa header { background: var(--s-marca); color: var(--s-tinta); }
+.sa-faixa h2 { font-weight: 800; }
+.sa-faixa li { border-color: var(--s-linha); }
+.sa-nome, .sa-nome small { color: var(--s-apoio); }
+.sa-alta { color: #1B7344; }
+.sa-baixa { color: #B03528; }
+.sa-dolar strong { color: var(--s-marca-texto); }
+.sa-escura { background: var(--s-bloco); color: var(--s-tinta); --linha: #DCDFE3; --suave: var(--s-apoio); }
+.sa-escura > h2, .sa-escura .sa-todas { color: #9C3A14; }
+.sa-escura .sa-cartao { background: #fff; color: var(--s-tinta); }
+.sa-clara { background: var(--s-pratica); color: var(--s-tinta); --linha: #EFE3BC; }
+.sa-tarja { background: var(--s-marca); color: var(--s-tinta); }
+.sa-manchete h2 a, .sa-manchete li a { color: var(--s-tinta); }
+.sa-manchete h2, .sa-caixa > h2, .sa-cartao-txt h3, .sa-faixa strong { font-weight: 800; }
+.g-c2, .g-c5 { --assunto: var(--s-tinta); }
+.sa-numero { background: var(--s-bloco); color: var(--s-tinta); }
+.sa-numero span { color: var(--s-apoio); }
+.sa-parceiro { background: var(--s-marca); color: var(--s-tinta); }
+.sa-parceiro > a { background: var(--s-acao); color: var(--s-acao-texto); }
+.sa-slogan { font-weight: 800; }
+.anuncio { background: var(--s-pratica); color: var(--s-tinta); border: 1px solid #EFE3BC; border-top: 4px solid var(--s-marca-forte); }
+.anuncio p, .an-pontos span { color: var(--s-tinta); }
+.anuncio::after { border-color: var(--s-marca-forte); opacity: .35; }
+.an-pontos li { background: #fff; border-color: #EFE3BC; }
+.an-pontos strong { color: var(--s-marca-texto); }
+.an-links a { color: var(--s-tinta); }
+.an-links a + a { border-color: #EFE3BC; }
+.an-selos strong { background: var(--s-marca-forte); color: var(--s-tinta); }
+.an-parceiro { border-color: #9A7B1C; color: var(--s-marca-texto); }
+.an-botao { background: var(--s-acao); color: var(--s-acao-texto); }
+.anuncio :focus-visible { outline-color: #1F5C99; }
+.proposito { background: var(--s-pratica); color: var(--s-tinta); }
+.l-meses a[aria-current] { background: var(--s-acao); border-color: var(--s-acao); }
+.l-meses a[aria-current] span { background: var(--s-marca-forte); color: var(--s-tinta); }
+.rodape { background: var(--s-bloco); color: var(--s-tinta); border-top: 1px solid #DCDFE3; }
+.rodape h2, .rodape-colunas h2 { color: var(--s-tinta); border-bottom-color: var(--s-marca-forte); }
+.rodape a, .rodape li, .rodape p { color: var(--s-tinta); }
+.rodape .credito { color: var(--s-apoio); border-top-color: #DCDFE3; }
+.rodape .botao { background: var(--s-acao); color: var(--s-acao-texto); }
+.rodape-atalhos a { color: #1F5C99; }
+.rodape :focus-visible { outline-color: #1F5C99; }
